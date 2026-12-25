@@ -2,7 +2,7 @@ services:
   - type: web
     name: smartfarm-cloud
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /health
     envVars:
       - key: CAMERA_TOKEN
