@@ -3,6 +3,7 @@ services:
     name: smartfarm-cloud
     runtime: docker
     plan: free
+    rootDir: SmartFarm_Cloud_Project_Updated/SmartFarm_Cloud
     healthCheckPath: /health
     envVars:
       - key: CAMERA_TOKEN
